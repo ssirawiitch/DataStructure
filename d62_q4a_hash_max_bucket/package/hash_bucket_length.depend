@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1732969021 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d62_q4a_hash_max_bucket\package\main.cpp
+	<stdexcept>
+	<iostream>
+	"unordered_map.h"
+	"student.h"
+	<vector>
+
+1732969021 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d62_q4a_hash_max_bucket\package\unordered_map.h
+	<stdexcept>
+	<iostream>
+	<functional>
+	<vector>
+
+1732970606 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d62_q4a_hash_max_bucket\package\student.h
+	<algorithm>
+	<iostream>
+

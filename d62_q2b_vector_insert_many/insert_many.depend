@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1728021812 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d62_q2b_vector_insert_many\main.cpp
+	<stdexcept>
+	<iostream>
+	"vector.h"
+	"student.h"
+	<vector>
+
+1728021812 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d62_q2b_vector_insert_many\vector.h
+	<stdexcept>
+	<iostream>
+
+1728026149 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d62_q2b_vector_insert_many\student.h
+	<algorithm>
+

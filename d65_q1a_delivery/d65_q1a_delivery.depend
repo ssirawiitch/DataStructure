@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1728122159 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q1a_delivery\main.cpp
+	<iostream>
+	<vector>
+	<stack>
+	<algorithm>
+	<queue>
+

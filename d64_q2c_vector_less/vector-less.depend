@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1726738530 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q2c_vector_less\main.cpp
+	<stdexcept>
+	<iostream>
+	<string>
+	<cassert>
+	<vector>
+	"vector.h"
+	"student.h"
+
+1726738530 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q2c_vector_less\vector.h
+	<stdexcept>
+	<iostream>
+
+1726740444 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q2c_vector_less\student.h
+

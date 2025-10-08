@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1727248310 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q2a_mitosis\student\main.cpp
+	"student.h"
+	<iostream>
+	<vector>
+
+1727249416 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q2a_mitosis\student\student.h
+	"stack.h"
+
+1727248310 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q2a_mitosis\student\stack.h
+	<stdexcept>
+	<iostream>
+	<set>
+

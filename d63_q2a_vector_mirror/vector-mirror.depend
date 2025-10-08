@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1726314121 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q2a_vector_mirror\main.cpp
+	<stdexcept>
+	<iostream>
+	"vector.h"
+	"student.h"
+
+1726314121 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q2a_vector_mirror\vector.h
+	<stdexcept>
+	<iostream>
+
+1728222561 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q2a_vector_mirror\student.h
+

@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1726412074 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d61_q1_ordered_set\main.cpp
+	<iostream>
+	"student.h"
+
+1726414004 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d61_q1_ordered_set\student.h
+	<vector>
+	<algorithm>
+	<unordered_set>
+

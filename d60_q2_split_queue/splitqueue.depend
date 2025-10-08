@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1728143008 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d60_q2_split_queue\main.cpp
+	<iostream>
+	<vector>
+	"queue.h"
+	"student.h"
+
+1728143008 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d60_q2_split_queue\queue.h
+	<stdexcept>
+	<iostream>
+	<vector>
+
+1728144204 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d60_q2_split_queue\student.h
+	<stdexcept>
+	<iostream>
+	<vector>
+	<queue>
+	"queue.h"
+

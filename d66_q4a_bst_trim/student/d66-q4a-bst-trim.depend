@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1731820105 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d66_q4a_bst_trim\student\main.cpp
+	<iostream>
+	"map_bst.h"
+	"student.h"
+
+1731820105 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d66_q4a_bst_trim\student\map_bst.h
+	<iostream>
+
+1731826311 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d66_q4a_bst_trim\student\student.h
+	"map_bst.h"
+

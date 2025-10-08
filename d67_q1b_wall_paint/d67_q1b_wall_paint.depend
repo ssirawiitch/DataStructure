@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1728387015 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d67_q1b_wall_paint\main.cpp
+	<iostream>
+	<vector>
+	<queue>
+	<map>
+	<algorithm>
+

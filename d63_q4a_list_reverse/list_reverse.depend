@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1731393257 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q4a_list_reverse\main.cpp
+	<stdexcept>
+	<assert.h>
+	<vector>
+	<iostream>
+	<stdio.h>
+	<stdlib.h>
+	<string>
+	"list.h"
+	"student.h"
+
+1731393257 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q4a_list_reverse\list.h
+	<stdexcept>
+	<iostream>
+
+1731394273 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q4a_list_reverse\student.h
+	<algorithm>
+

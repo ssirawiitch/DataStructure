@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1731739461 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q4b_list_extract\main.cpp
+	<stdexcept>
+	<assert.h>
+	<vector>
+	<iostream>
+	<stdio.h>
+	<stdlib.h>
+	<string>
+	"list.h"
+	"student.h"
+
+1731739461 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q4b_list_extract\list.h
+	<stdexcept>
+	<iostream>
+
+1731741945 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q4b_list_extract\student.h
+	<algorithm>
+

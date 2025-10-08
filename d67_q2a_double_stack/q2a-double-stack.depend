@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1728399713 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d67_q2a_double_stack\main.cpp
+	"stack.h"
+	"student.h"
+	<iostream>
+
+1728399713 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d67_q2a_double_stack\stack.h
+	<stdexcept>
+	<iostream>
+	<stack>
+
+1728400610 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d67_q2a_double_stack\student.h
+	"stack.h"
+

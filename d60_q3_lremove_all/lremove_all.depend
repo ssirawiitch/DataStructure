@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1731391303 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d60_q3_lremove_all\main.cpp
+	<stdexcept>
+	<vector>
+	<iostream>
+	<stdio.h>
+	<stdlib.h>
+	"list.h"
+	"student.h"
+
+1731391303 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d60_q3_lremove_all\list.h
+	<stdexcept>
+	<iostream>
+
+1731392090 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d60_q3_lremove_all\student.h
+

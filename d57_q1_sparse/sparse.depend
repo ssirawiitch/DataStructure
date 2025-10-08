@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1729936525 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d57_q1_sparse\main_sparse.cpp
+	"sparsegraph.h"
+	<iostream>
+	<vector>
+
+1730086333 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d57_q1_sparse\sparsegraph.h
+	<vector>
+	<algorithm>
+

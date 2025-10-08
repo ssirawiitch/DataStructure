@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1725548682 source:c:\users\siraw\downloads\package_pair_gte\main.cpp
+	<stdexcept>
+	<iostream>
+	"pair.h"
+	"student.h"
+	<string>
+
+1725548682 c:\users\siraw\downloads\package_pair_gte\pair.h
+	<iostream>
+	<assert.h>
+
+1726023937 c:\users\siraw\downloads\package_pair_gte\student.h
+

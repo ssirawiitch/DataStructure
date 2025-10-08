@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1729930178 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q3a_queue_m2b\main.cpp
+	<iostream>
+	<vector>
+	"queue.h"
+	"student.h"
+	<stdio.h>
+
+1729930178 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q3a_queue_m2b\queue.h
+	<stdexcept>
+	<iostream>
+
+1729932685 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q3a_queue_m2b\student.h
+	<algorithm>
+	<iostream>
+

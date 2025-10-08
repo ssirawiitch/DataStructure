@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1730451932 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q3b_queue_reverse\main.cpp
+	<iostream>
+	<string>
+	"queue.h"
+	"student.h"
+
+1730451932 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q3b_queue_reverse\queue.h
+	<stdexcept>
+	<iostream>
+
+1730452521 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q3b_queue_reverse\student.h
+	<cassert>
+

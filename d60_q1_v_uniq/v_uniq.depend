@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1726455531 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d60_q1_v_uniq\main.cpp
+	<iostream>
+	<vector>
+	"vector.h"
+	"student.h"
+	<stdio.h>
+	<stdlib.h>
+
+1726455531 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d60_q1_v_uniq\vector.h
+	<stdexcept>
+	<iostream>
+	<vector>
+
+1726457977 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d60_q1_v_uniq\student.h
+	<unordered_set>
+	<vector>
+

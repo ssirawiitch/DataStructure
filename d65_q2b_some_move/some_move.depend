@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1728103828 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q2b_some_move\main.cpp
+	"student.h"
+	"vector-sm.h"
+	<iostream>
+	<vector>
+
+1728116337 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q2b_some_move\student.h
+	"vector-sm.h"
+	<algorithm>
+	<iostream>
+	<vector>
+
+1728103828 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q2b_some_move\vector-sm.h
+	<algorithm>
+	<iostream>
+	<stdexcept>
+	<vector>
+

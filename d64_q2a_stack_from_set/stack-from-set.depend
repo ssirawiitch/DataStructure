@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1728026332 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q2a_stack_from_set\main.cpp
+	<iostream>
+	<stack>
+	"student.h"
+	<assert.h>
+	<exception>
+	<set>
+	<string>
+	<sstream>
+
+1728028095 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q2a_stack_from_set\student.h
+	"stack.h"
+
+1728026332 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q2a_stack_from_set\stack.h
+	<stdexcept>
+	<iostream>
+	<set>
+

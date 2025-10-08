@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1729437494 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d58_q2_hequal\main.cpp
+	<stdexcept>
+	<iostream>
+	"priority_queue.h"
+	"student.h"
+	<vector>
+
+1729437494 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d58_q2_hequal\priority_queue.h
+	<stdexcept>
+	<iostream>
+
+1729868180 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d58_q2_hequal\student.h
+

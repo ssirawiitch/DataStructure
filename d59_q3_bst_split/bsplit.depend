@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1731830533 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d59_q3_bst_split\main.cpp
+	<stdexcept>
+	<vector>
+	<iostream>
+	<stdio.h>
+	<stdlib.h>
+	"map_bst.h"
+	"student.h"
+	<algorithm>
+
+1731830533 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d59_q3_bst_split\map_bst.h
+	<iostream>
+
+1731831843 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d59_q3_bst_split\student.h
+

@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1731742035 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q4a_list_check\main.cpp
+	<iostream>
+	<vector>
+	"list.h"
+	"student.h"
+
+1731742035 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q4a_list_check\list.h
+	<stdexcept>
+	<iostream>
+
+1731743795 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q4a_list_check\student.h
+

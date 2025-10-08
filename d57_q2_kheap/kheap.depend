@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1730614784 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d57_q2_kheap\main.cpp
+	<stdio.h>
+	<stdlib.h>
+	<algorithm>
+	<functional>
+	<iostream>
+	"priority_queue.h"
+	"student.h"
+
+1730614784 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d57_q2_kheap\priority_queue.h
+	<stdexcept>
+	<iostream>
+
+1730617280 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d57_q2_kheap\student.h
+	"priority_queue.h"
+	<iostream>
+	<queue>
+

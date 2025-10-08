@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1731560248 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d59_q3_list_split\main.cpp
+	<stdexcept>
+	<vector>
+	<iostream>
+	<stdio.h>
+	<stdlib.h>
+	"list.h"
+	"student.h"
+
+1731560248 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d59_q3_list_split\list.h
+	<stdexcept>
+	<iostream>
+
+1731566731 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d59_q3_list_split\student.h
+

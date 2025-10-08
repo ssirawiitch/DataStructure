@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1726758636 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d62_q2b_stack_deep_push\main.cpp
+	<iostream>
+	<vector>
+	<stack>
+	"stack.h"
+	"student.h"
+
+1726758636 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d62_q2b_stack_deep_push\stack.h
+	<stdexcept>
+	<iostream>
+	<vector>
+	<stack>
+	<stdio.h>
+
+1726760510 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d62_q2b_stack_deep_push\student.h
+

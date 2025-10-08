@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1728030071 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q2a_no_move\package\main.cpp
+	<stdexcept>
+	<iostream>
+	"vector-nm.h"
+	"student.h"
+
+1728030071 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q2a_no_move\package\vector-nm.h
+	<stdexcept>
+	<iostream>
+	<vector>
+
+1728034854 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q2a_no_move\package\student.h
+	<algorithm>
+

@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1726303287 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q2b_vector_compress\main.cpp
+	<stdexcept>
+	<iostream>
+	"vector.h"
+	"student.h"
+
+1726303287 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q2b_vector_compress\vector.h
+	<stdexcept>
+	<iostream>
+
+1726307222 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q2b_vector_compress\student.h
+

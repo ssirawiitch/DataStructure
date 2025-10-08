@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1726823282 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q2b_split_stack\main.cpp
+	<iostream>
+	<vector>
+	<algorithm>
+	"student.h"
+
+1726825102 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q2b_split_stack\student.h
+	"stack.h"
+	<algorithm>
+	<vector>
+	<stack>
+
+1726823282 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d65_q2b_split_stack\stack.h
+	<stdexcept>
+	<iostream>
+	<set>
+

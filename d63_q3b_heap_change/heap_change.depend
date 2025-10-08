@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1729349658 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q3b_heap_change\main.cpp
+	<iostream>
+	<vector>
+	"priority_queue.h"
+	"student.h"
+
+1729349658 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q3b_heap_change\priority_queue.h
+	<stdexcept>
+	<iostream>
+
+1729355336 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q3b_heap_change\student.h
+	<assert.h>
+

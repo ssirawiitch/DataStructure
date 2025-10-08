@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1730541087 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q3b_heap_level\main.cpp
+	<algorithm>
+	<random>
+	<chrono>
+	<cassert>
+	<string>
+	"priority_queue.h"
+	"student.h"
+
+1730541087 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q3b_heap_level\priority_queue.h
+	<stdexcept>
+	<iostream>
+	<vector>
+
+1730553929 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q3b_heap_level\student.h
+	<algorithm>
+	<vector>
+	<cmath>
+	<algorithm>
+	"priority_queue.h"
+

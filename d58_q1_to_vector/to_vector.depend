@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1729935224 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d58_q1_to_vector\main.cpp
+	<iostream>
+	<stack>
+	<assert.h>
+	"queue.h"
+	"student.h"
+
+1729935224 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d58_q1_to_vector\queue.h
+	<stdexcept>
+	<iostream>
+	<vector>
+
+1729935937 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d58_q1_to_vector\student.h
+

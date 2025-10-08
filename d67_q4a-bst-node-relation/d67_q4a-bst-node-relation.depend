@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1732968085 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d67_q4a-bst-node-relation\main.cpp
+	<iostream>
+	"map_bst.h"
+	"student.h"
+
+1732968085 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d67_q4a-bst-node-relation\map_bst.h
+	<iostream>
+
+1732968930 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d67_q4a-bst-node-relation\student.h
+	"map_bst.h"
+

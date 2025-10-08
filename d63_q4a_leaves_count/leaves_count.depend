@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1731468132 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q4a_leaves_count\main.cpp
+	<stdexcept>
+	<iostream>
+	"map_bst.h"
+	"student.h"
+	<vector>
+
+1731468132 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q4a_leaves_count\map_bst.h
+	<iostream>
+
+1731469433 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d63_q4a_leaves_count\student.h
+	<algorithm>
+	<iostream>
+

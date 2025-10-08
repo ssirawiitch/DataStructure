@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1726740905 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q2a_vector_block_swap\main.cpp
+	<stdexcept>
+	<iostream>
+	"vector.h"
+	"student.h"
+
+1726740905 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q2a_vector_block_swap\vector.h
+	<stdexcept>
+	<iostream>
+
+1726742774 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q2a_vector_block_swap\student.h
+

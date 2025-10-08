@@ -1,0 +1,17 @@
+#ifndef __STUDENT_H_
+#define __STUDENT_H_
+
+template <typename T>
+bool CP::queue<T>::operator==(const CP::queue<T> &other) const {
+  //write your code here
+  CP::queue<T> temp(other);
+  if(mSize == other.mSize){
+    for(int i = 0;i<mSize;i++){
+        if(mData[(mFront+i)%mCap] != other.mData[(other.mFront+i)%other.mCap]){
+            return false;
+        }
+    }return true;
+  }else{return false;}
+}
+
+#endif

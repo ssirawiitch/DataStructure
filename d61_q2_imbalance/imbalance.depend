@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1731598869 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d61_q2_imbalance\main.cpp
+	<iostream>
+	"map_bst.h"
+
+1731598869 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d61_q2_imbalance\map_bst.h
+	<iostream>
+	"student.h"
+
+1731855463 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d61_q2_imbalance\student.h
+

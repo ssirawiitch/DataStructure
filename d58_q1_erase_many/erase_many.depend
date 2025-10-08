@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1726737533 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d58_q1_erase_many\main.cpp
+	<iostream>
+	<stdio.h>
+	<stdlib.h>
+	<vector>
+	"vector.h"
+	"student.h"
+
+1726736076 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d58_q1_erase_many\vector.h
+	<stdexcept>
+	<iostream>
+	<vector>
+
+1728142403 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d58_q1_erase_many\student.h
+	<vector>
+

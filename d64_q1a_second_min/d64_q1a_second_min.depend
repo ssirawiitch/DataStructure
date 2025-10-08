@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1725175919 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d64_q1a_second_min\main.cpp
+	<algorithm>
+	<iostream>
+	<stack>
+	<queue>
+	<vector>
+	<set>
+	<map>
+	<list>
+

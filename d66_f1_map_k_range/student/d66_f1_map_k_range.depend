@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1731479966 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d66_f1_map_k_range\student\main.cpp
+	<iostream>
+	"map_bst_lite.h"
+	"student.h"
+
+1731479966 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d66_f1_map_k_range\student\map_bst_lite.h
+	<iostream>
+	<vector>
+
+1731482063 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d66_f1_map_k_range\student\student.h
+	<vector>
+	"map_bst_lite.h"
+

@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1728188258 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\q2 66\83 vector range erase\package-vector-range-erase\student\main.cpp
+	<iostream>
+	<vector>
+	"vector.h"
+	"student.h"
+
+1728188258 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\q2 66\83 vector range erase\package-vector-range-erase\student\vector.h
+	<stdexcept>
+	<iostream>
+	<vector>
+
+1728194683 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\q2 66\83 vector range erase\package-vector-range-erase\student\student.h
+	"vector.h"
+	<algorithm>
+

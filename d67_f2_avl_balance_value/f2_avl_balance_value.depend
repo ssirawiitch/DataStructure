@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1733886169 source:c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d67_f2_avl_balance_value\main.cpp
+	<iostream>
+	<vector>
+	"map_avl.h"
+	"student.h"
+
+1733886169 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d67_f2_avl_balance_value\map_avl.h
+	<iostream>
+	<vector>
+	<assert.h>
+
+1733889198 c:\users\siraw\onedrive\à´Ê¡ì·çÍ»\c++\grader\d67_f2_avl_balance_value\student.h
+	"map_avl.h"
+	<vector>
+
